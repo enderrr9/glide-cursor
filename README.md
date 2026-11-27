@@ -1,6 +1,6 @@
 # Glide Cursor
 
-Glide replaces every Windows cursor with a smooth, rounded, animated one. Ten styles, trails, jelly stretch, click ripples, Music pulse and more, in one ~400 KB app.
+Glide replaces every Windows cursor with a smooth, rounded, animated one. Ten styles, trails, click ripples, Music pulse and more, in one ~400 KB app.
 
 **Website:** https://glide-cursor.vercel.app
 
